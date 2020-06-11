@@ -11,10 +11,15 @@ To understand the basics of Loops, List, Tuples, Functions in python #Tasks
 
 3.To get the wordcount in a file.
 
-### Tasks performed:
-1.Loops(general loop and comprehensive loop)
+## Tasks performed:
+### 1.Loops(general loop and comprehensive loop)
 Code: 
-![code1](https://github.com/vemula1802/Python-Deeplearning/blob/master/ICP2/Documentation/weights.JPG)
+Here we have converted the weights from lbs to kgs using loops and list comprehensions and printed the outputs.
+![code1](https://github.com/vemula1802/Python-Deeplearning/blob/master/ICP2/Documentation/code1.JPG)
 
 And the output can be visualised as follows.
+![out1](https://github.com/vemula1802/Python-Deeplearning/blob/master/ICP2/Documentation/out1.JPG)
+
+### 2. Function
+
 
