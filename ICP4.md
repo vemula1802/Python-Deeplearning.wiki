@@ -15,11 +15,14 @@ Output:
 ![output1](https://github.com/vemula1802/Python-Deeplearning/blob/master/ICP4/Documentation/output1.JPG)
 
 Plot:
+
 ![plot](https://github.com/vemula1802/Python-Deeplearning/blob/master/ICP4/Documentation/Figure_1.jpeg)
+
+- Yes, we should keep this feature due to the strong correlation with between the two.
 
 2)Implement Naïve Bayes method using scikit-learn library
 
-Use dataset available in https://umkc.box.com/s/ea6wn1cidukan67t02j60nmp1ljln3kdUse train_test_split to create training and testing part
+* Use dataset available in https://umkc.box.com/s/ea6wn1cidukan67t02j60nmp1ljln3kdUse train_test_split to create training and testing part
 
 Evaluate the model on testing part using score and classification_report(y_true, y_pred)
 
@@ -45,5 +48,6 @@ Output:
 ![output3](https://github.com/vemula1802/Python-Deeplearning/blob/master/ICP4/Documentation/output3.JPG)
 
 
+-For this scenario 
 
 [Youtube Link](https://www.youtube.com/watch?v=esAzRfy3Xs8&feature=youtu.be)
