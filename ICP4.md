@@ -48,6 +48,6 @@ Output:
 ![output3](https://github.com/vemula1802/Python-Deeplearning/blob/master/ICP4/Documentation/output3.JPG)
 
 
--For this scenario 
+### -For this scenario Bayle's algorithm worked better than SVC as Bayle's accuracy is 46.15 and SVC's accuracy is 40.
 
 [Youtube Link](https://www.youtube.com/watch?v=esAzRfy3Xs8&feature=youtu.be)
