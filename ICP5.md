@@ -46,4 +46,7 @@ Create Multiple Regression for the “wine quality” dataset. In this data set 
 
 ![PLot3](https://github.com/vemula1802/Python-Deeplearning/blob/master/ICP5/Documentation/Figure_3.png)
 
-[https://youtu.be/w7JCcCI0YC8](Video Link)
+
+
+
+[Video Link](https://youtu.be/w7JCcCI0YC8)
