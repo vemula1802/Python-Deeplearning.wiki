@@ -25,7 +25,7 @@ B) Apply tokenization, POS, Stemming, Lemmatization, Trigram and Named Entity Re
 ![code22](https://github.com/vemula1802/Python-Deeplearning/blob/master/ICP7/Documentation/code2_2.JPG)
 
 ### Output : 
-[output](https://github.com/vemula1802/Python-Deeplearning/blob/master/ICP7/Documentation/output2)
+[output](https://github.com/vemula1802/Python-Deeplearning/blob/master/ICP7/Documentation/task2_output.txt)
 
 
 [Video Link](https://youtu.be/zOgh0aVwIVM)
