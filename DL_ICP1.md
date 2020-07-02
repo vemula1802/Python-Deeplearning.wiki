@@ -11,7 +11,7 @@ Basics of Tensorflow and Keras.
 ### Output 1)
 ![out1](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP1/Documentation/output1.JPG)
 
-### Output 2)
+### Output 2 and 3)
 
 ![out2and3](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP1/Documentation/output2and3.JPG)
 
