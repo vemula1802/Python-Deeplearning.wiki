@@ -59,6 +59,8 @@ We have divided the task in such a way that one person one question and then we 
 
 **Code:** 
 
+
+![sdff](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%201_Code%20part%201.PNG)
 ![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%201_Code%20part%201.PNG)
 
 ![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%201_Code%20part%202.PNG)
