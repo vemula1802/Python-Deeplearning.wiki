@@ -59,19 +59,17 @@ We have divided the task in such a way that one person one question and then we 
 
 **Code:** 
 
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%201_Code%20part%201.PNG)
 
-![sdff](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%201_Code%20part%201.PNG)
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%201_Code%20part%201.PNG)
-
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%201_Code%20part%202.PNG)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%201_Code%20part%202.PNG)
 
 a. Naïve Bayes was used as the initial classification technique and resulted in a 99.30% accuracy rate.
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%201_Output_2.PNG)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%201_Output_2.PNG)
 
 b.There are 284,315 causes of real transactions and 492 cases of fraudulent transactions in our dataset, this can be visually represented as a percentage using a pie chart: 
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%201_Output_1.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%201_Output_1.png)
 
 c.	KNN is a useful technique to use for this problem since the unbalanced dataset gets split into a binary choice of real (0) and fraud (1) and thus there is not a bias towards one of the options. The test sample is then used to get a more accurate result without losing any information. Using KNN we were able to get an accuracy rate of 99.85%.
  
@@ -103,29 +101,29 @@ The Dataset given provided has five columns CustomerID, Gender, Age, Annual Inco
 
 **Code:**
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%202_Code%20part%201.PNG)  
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%202_Code%20part%201.PNG)  
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%202_Code%20part%202.PNG)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%202_Code%20part%202.PNG)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%202_Code%20part%203.PNG)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%202_Code%20part%203.PNG)
 
 a. Report which K is the best using the elbow method. 
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%202_Output_2.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%202_Output_2.png)
 
 From the graph we can see after 5 clusters the graph is reduced at constant pace so we can take number of clusters as 5.
 
 b. Evaluate  with  silhouette  score  or  other  scores  relevant  for  unsupervised  approaches (before applying clustering clean the data setif needed)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%202_Output_4.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%202_Output_4.png)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%202_Output_5.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%202_Output_5.png)
  
 c. Can you interpret the clustering result that you have visualized?
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%202_Output_1.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%202_Output_1.png)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%202_Output_3.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%202_Output_3.png)
 
 From the first graph we can clearly state that there can be only 5 clusters.
 
@@ -149,27 +147,27 @@ Predicting the temperature using the weather details specified in the data set w
  
 **Code:**
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%203_Code%20part%201.PNG)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%203_Code%20part%201.PNG)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%203_Code%20part%202.PNG)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%203_Code%20part%202.PNG)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%203_Code%20part%203.PNG)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%203_Code%20part%203.PNG)
 
 1. Apply some Exploratory Data Analysis to draw some insight from the data.
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%203_Output_1.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%203_Output_1.png)
  
 All the features and target label has been visualized with values on X axis and no of the records in the data set on Y Axis.
 
 2. Visualize the data and draw the model line
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%203_Output_2.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%203_Output_2.png)
  
 The top 3 correlated features in the data set with respect to the target label are Apparent Temperature, Wind Speed, and Wind Barring. The data of these 3 features is visualized with target label “temperature”.
 
 3. Evaluate the model and try to interpret the performance that you get
  
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%203_Output_3.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%203_Output_3.png)
 
 Two Models have trained for the following data set. First model with all the features and the second model with top 3 correlated features. R squared value and RMSE value has been calculated for both the models.
 
@@ -181,7 +179,7 @@ R squared for the second model is 0.98
 
 RMSE values for the second model is 1.31
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%203_Output_4.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%203_Output_4.png)
 
 # Question-4:
 
@@ -207,23 +205,23 @@ Below is the source code for it.
 
 **Code:**
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%204_Code%20part%201.PNG)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%204_Code%20part%201.PNG)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%204_Code%20part%202.PNG)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%204_Code%20part%202.PNG)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%204_Code%20part%203.PNG)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%204_Code%20part%203.PNG)
  
 First step is cleaning the text data and transforming the text data into numerical data as shown below. Unnamed columns are deleted, and numerical data is displayed. 
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%204_Output_1.png) 
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%204_Output_1.png) 
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%204_Output_2.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%204_Output_2.png)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%204_Output_3.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%204_Output_3.png)
 
 And the classification technique MultinomialNB is applied to calculate the accuracy score.
  
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%204_Output_4.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%204_Output_4.png)
 
 The Accuracy score using TFIDF technique is 96.14%
 
@@ -247,39 +245,39 @@ So here we have decided to use cars.csv data set which 8 columns and 261 rows.
 
 **Code:**
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Code%20part%201.PNG)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Code%20part%201.PNG)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Code%20part%202.PNG)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Code%20part%202.PNG)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Code%20part%203.PNG)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Code%20part%203.PNG)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Code%20part%204.PNG)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Code%20part%204.PNG)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Code%20part%205.PNG)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Code%20part%205.PNG)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Code%20part%206.PNG)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Code%20part%206.PNG)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Code%20part%207.PNG)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Code%20part%207.PNG)
  
 1.	Perform exploratory data analysis on the data set (it can be anything on your choice that gives insight about the dataset).
 
 Top three correlated features are also printed.
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Output_8.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Output_8.png)
 
 Scatter plot is used to plot the data for each column or feature against the target column “brand”
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Output_1.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Output_1.png)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Output_2.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Output_2.png)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Output_3.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Output_3.png)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Output_4.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Output_4.png)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Output_5.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Output_5.png)
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Output_6.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Output_6.png)
 
 Performed visualizations on features vs target label (brand) in the data set.  
 
@@ -287,21 +285,21 @@ Performed visualizations on features vs target label (brand) in the data set.
 
 To apply the KNN classification we have to find the K value i.e. the number of clusters.
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Output_7.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Output_7.png)
  
 At K = 3 the value remains unchanged hence the number of cluster would be 3, with this now we can perform KNN classification algorithm.
  
 K-Neighbors Accuracy training Score:  0.8509615384615384
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Output_10.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Output_10.png)
  
 Naive Bayes Accuracy Score:  0.7211538461538461
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Output_9.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Output_9.png)
 
 Support Vector Machines Accuracy Score:  0.7019230769230769
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Output_11.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Output_11.png)
 
 Among three classifiers, KNN gives the better result, which has got highest accuracy value.
 
@@ -309,11 +307,11 @@ Among three classifiers, KNN gives the better result, which has got highest accu
 
 Support Vector Machines (Linear) score:  0.7548076923076923
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Output_12.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Output_12.png)
 
 Support Vector Machines (Non-Linear) score:  0.7019230769230769
 
-![](https://github.com/vemula1802/Python-Deeplearning/tree/master/Lab1/Documentation/Question%205_Output_13.png)
+![](https://github.com/Shravyala/Python-Deep-Learning/blob/master/Project%20Exam-1/Output%20Images/Question%205_Output_13.png)
 
 SVM with Linear Kernel gives the more accurate result when compared with non-linear kernel.
 
