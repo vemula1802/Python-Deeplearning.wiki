@@ -36,3 +36,18 @@ Output :
 
 ![output3](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP2/Documentation/output2.JPG)
 ![output3](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP2/Documentation/output3.JPG)
+
+### Task 4)
+Run the same code without scaling the images, how the accuracy changes
+
+Code : 
+
+![code4_1](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP2/Documentation/code4_1.JPG)
+![code4_1](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP2/Documentation/code4_2.JPG)
+
+Output : 
+
+![out4](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP2/Documentation/output4.JPG)
+
+
+[Video Link](https://www.youtube.com/watch?v=I89WT89kYWM&feature=youtu.be)
