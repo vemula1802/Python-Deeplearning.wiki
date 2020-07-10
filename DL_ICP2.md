@@ -49,5 +49,9 @@ Output :
 
 ![out4](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP2/Documentation/output4.JPG)
 
+The output of the initial model
+
+![out123](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP2/Documentation/output1.JPG)
+
 
 [Video Link](https://www.youtube.com/watch?v=I89WT89kYWM&feature=youtu.be)
