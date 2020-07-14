@@ -11,8 +11,14 @@ Code:
 ![code1_1](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP3/Documentation/code1_2.JPG)
  
 Output : 
+with the above code and input_dim = 2000
 
 ![out1](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP3/Documentation/output1.JPG)
+
+Output with input_dim = 2470
+
+![output1_1](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP3/Documentation/output1_1.JPG)
+
 
 ### Task 2)
         Add embedding layer to the model, did you experience any improvement?
