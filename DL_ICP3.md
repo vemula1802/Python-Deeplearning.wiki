@@ -23,6 +23,7 @@ Code :
 ![code2_1](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP3/Documentation/code2_2.JPG)
 
 Output : 
+
 ![out2](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP3/Documentation/output2.JPG)
 
 Observation : 
