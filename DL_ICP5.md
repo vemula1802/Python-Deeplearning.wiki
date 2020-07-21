@@ -1,0 +1,37 @@
+Name : Rajashekar reddy Vemula    Class ID: 47
+
+## Topics learnt: 
+In this ICP, we have learnt about difference between FNN and RNN, what is RNN and LSTM.
+
+## Objectives of this ICP:
+**1. Save the model and use the saved model to predict on new text data (ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”)**
+
+* The data set considered here is Sentiment.csv
+* Below is the link for source code.
+ https://umkc.box.com/s/xrxrv8un2xen18yb1p9nq2xw70tm849g
+* Import the necessary libraries
+* Reading the CSV as a pandas data frame.
+* Having only necessary two columns in the data frame.
+* Next step is data pre-processing
+* Replacing the special characters and rt in the text data with empty space
+* Maximum features taken is 2000.
+* Converting the text data into lower case
+* Used the tokenizer API and performed fi to text and text to sequence methods on the text data.
+* No of neurons and embedded dimensions are 128 and 196
+* Next is the model creation
+* Initialized the sequential layer
+* Added the embedded layer, dropout is 0.2 and output layer is softmax
+* Loss used is categorical_crossentropy, the optimizer is Adam and Metics is accuracy.
+* Converting the categorical Y data to the numerical format and split it into test and train data
+* Model execution is done. Accuracy and loss values are printed.
+* Save and load the model
+
+ Below is the source code: 
+
+![code1](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP5/Documentation/code1_1.JPG)
+![code1](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP5/Documentation/code1_2.JPG)
+Code for finding the type of the tweet.
+
+![code1](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP5/Documentation/code1_1.JPG)
+
+
