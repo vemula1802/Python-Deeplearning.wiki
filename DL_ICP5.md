@@ -40,6 +40,7 @@ Code for finding the type of the tweet.
 ![code1](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP5/Documentation/code1_1.JPG)
 
 Output : 
+
 ![out23](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP5/Documentation/output1_2.JPG)
 
 
@@ -59,6 +60,7 @@ Below is the source code:
 ![code21](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP5/Documentation/code2_2.JPG)
 
 Output : 
+
 ![out2](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP5/Documentation/output2.JPG)
 
 
