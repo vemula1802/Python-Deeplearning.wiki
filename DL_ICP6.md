@@ -24,3 +24,22 @@ Output :
 ![out1_1](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP6/Documentation/out1_3.JPG)
 ![out1_1](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP6/Documentation/out1_4.JPG)
 ![out1_1](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP6/Documentation/out1_5.JPG)
+
+[output console](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP6/Documentation/output1.txt)
+
+
+
+3) Repeat the question 2 on the denoisening autoencoder
+
+COde : 
+
+![code2_1](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP6/Documentation/code2_1.JPG)
+![code2_1](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP6/Documentation/code2_2.JPG)
+
+Output : 
+
+![out12](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP6/Documentation/out2_1.JPG)
+![out12](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP6/Documentation/out2_2.JPG)
+
+
+[output console](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP6/Documentation/output2.txt)
