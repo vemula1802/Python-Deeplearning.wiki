@@ -43,3 +43,6 @@ Output :
 
 
 [output console](https://github.com/vemula1802/Python-Deeplearning/blob/master/DL_ICP6/Documentation/output2.txt)
+
+
+[Youtube Link](https://youtu.be/K02_VsI4ZqE)
